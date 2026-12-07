@@ -1,0 +1,68 @@
+body {
+    background-color: lavenderblush;
+    background-image: url("background.png");
+    color: maroon;
+    font-size: 18px;
+}
+.header {
+    background-color: pink;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 97%;
+    padding: 10px;
+}
+.header a {
+    color: maroon;
+    text-decoration: none;
+    margin: 10px;
+}
+.head-child1 {
+    text-align: left;
+}
+.head-child2 {
+    text-align: right;
+}
+.container {
+    margin-top: 80px;
+}
+.title {
+    background-color: pink;
+    color: maroon;
+    text-align: center;
+    padding: 20px;
+}
+h2 {
+    color: darkred;
+    text-align: center;
+}
+h3 {
+    color: blue;
+    font-size: 22px;
+    text-align: center;
+}
+p {
+    color:blue;
+    font-size: 17px;
+    text-align: center;
+}
+img {
+    width: 150px;
+    height: 150px;
+    border: 2px solid blue;
+    margin: 10px;
+}
+.admin-item {
+    display: inline-block;
+    width: 200px;
+    margin: 15px;
+    text-align: center;
+}
+footer {
+    background-color: maroon;
+    color: blue;
+    text-align: center;
+    padding: 10px;
+}

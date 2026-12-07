@@ -1,0 +1,69 @@
+body {
+    background-color: lavenderblush;
+    background-image: url("background.png");
+    color: maroon;
+    font-size: 18px;
+}
+.header {
+    background-color: pink;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 97%;
+    padding: 10px;
+}
+.header a {
+    color: maroon;
+    text-decoration: none;
+    margin: 10px;
+}
+.head-child1 {
+    text-align: left;
+}
+.head-child2 {
+    text-align: right;
+}
+.container {
+    margin-top: 80px;
+}
+.title {
+    background-color: pink;
+    color: maroon;
+    text-align: center;
+    padding: 25px;
+    margin: 20px;
+    border: 2px solid maroon;
+}
+.quote-box {
+    color: maroon;
+    font-size: 22px;
+    text-align: center;
+    padding: 10px;
+}
+.offer-box {
+    background-color: mistyrose;
+    color: maroon;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid pink;
+}
+.about {
+    color: moccasin;
+    text-align: center;
+    padding: 20px;
+}
+h2 {
+    color: maroon;
+}
+h3 {
+    color: darkred;
+}
+footer {
+    background-color: maroon;
+    color: moccasin;
+    text-align: center;
+    padding: 10px;
+}
